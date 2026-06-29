@@ -1,0 +1,6 @@
+pair,description,signal,direction,prob_up,confidence_pct,confidence_tier,entry_date,exit_date,hold_days,current_price,model,model_type,model_wr_pct,model_auc,data_as_of,base_xgb_prob,base_rf_prob,base_lr_prob,base_et_prob
+GBPUSD,British Pound / US Dollar,SHORT,SELL,0.0,100.0,HIGH,2026-06-29,2026-07-06,5,1.34264,XGB-cal,aaim,59.1,0.5948,2026-06-17,0.3907,0.3873,0.3166,0.4421
+EURUSD,Euro / US Dollar,FLAT,NO TRADE,0.5,50.0,LOW,2026-06-29,2026-07-06,5,1.161,XGB-cal,v6,58.9,0.5892,2026-06-17,0.4331,0.4505,0.6225,0.4826
+USDJPY,US Dollar / Japanese Yen,LONG,BUY,0.5734,57.3,LOW,2026-06-29,2026-07-06,5,160.41901,Stack-cal,aaim,61.8,0.6652,2026-06-17,0.42,0.4506,0.3173,0.5121
+USDCAD,US Dollar / Canadian Dollar,FLAT,NO TRADE,0.506,50.6,LOW,2026-06-29,2026-07-06,5,1.39957,XGB-cal,v6,57.9,0.5279,2026-06-17,0.3124,0.4532,0.8996,0.4858
+EURJPY,Euro / Japanese Yen,FLAT,NO TRADE,0.4891,51.1,LOW,2026-06-29,2026-07-06,5,186.241,XGB-cal,aaim,63.7,0.5861,2026-06-17,0.2449,0.4508,0.3927,0.4541

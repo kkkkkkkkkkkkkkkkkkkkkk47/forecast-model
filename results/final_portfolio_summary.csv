@@ -1,0 +1,6 @@
+pair,model,n_trades,n_long,n_short,win_rate,profit_factor,ann_ret_pct,sharpe,final_equity,total_pnl
+GBPUSD,prob_stack_cal,35,20,15,0.6,1.905,0.23,1.751,100701.96,701.96
+EURUSD,prob_xgb_cal,20,18,2,0.75,2.728,0.21,2.718,100675.77,675.77
+USDJPY,prob_stack_cal,105,105,0,0.7238,2.432,1.25,2.382,104269.56,4269.56
+USDCAD,prob_stack_cal,96,49,47,0.5833,1.911,0.48,1.812,101654.36,1654.36
+EURJPY,prob_xgb_cal,43,43,0,0.6279,1.839,0.35,1.693,101190.87,1190.87

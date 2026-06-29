@@ -1,0 +1,38 @@
+# Large raw data — regenerate with fetch scripts
+data/m1_raw/
+data/m1_15min/
+data/m1_hourly/
+data/av_cache/
+
+# Old feature versions — only v6 needed
+data/features/
+data/features_v2/
+data/features_v3/
+data/features_v4/
+data/features_v5/
+
+# Trained model binaries (large pkl files)
+models/v5/
+models/v6/
+models/aaim_standalone/
+models/ensemble/
+
+# Old backtest result versions
+backtests/
+
+# Dashboard node modules
+dashboard/node_modules/
+dashboard/dist/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# macOS
+.DS_Store
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/

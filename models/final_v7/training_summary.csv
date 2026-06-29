@@ -1,0 +1,6 @@
+pair,model_type,best_model,auc,accuracy,win_rate,n_trades,trained_on
+GBPUSD,aaim,XGB-cal,0.5948,0.5708,0.5909,44,2023-01-12
+EURUSD,v6,XGB-cal,0.5892,0.5438,0.5893,168,2023-01-12
+USDJPY,aaim,Stack-cal,0.6652,0.6045,0.6182,165,2023-01-12
+USDCAD,v6,XGB-cal,0.5279,0.5348,0.5789,57,2023-01-12
+EURJPY,aaim,XGB-cal,0.5861,0.5798,0.6372,113,2023-01-12

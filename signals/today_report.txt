@@ -1,0 +1,15 @@
+FX SIGNAL REPORT — Sunday 28 June 2026
+============================================================
+
+USDJPY — LONG (BUY)
+  Confidence    : 57.9% [LOW]
+  Entry         : 2026-06-28 at market
+  Exit          : 2026-07-05 (5 trading days)
+  Current price : 160.41901
+  Model WR      : 61.7%
+
+NO TRADE:
+  GBPUSD — FLAT (prob=0.4489)
+  EURJPY — FLAT (prob=0.5185)
+  USDCAD — FLAT (prob=0.5060)
+  EURUSD — FLAT (prob=0.5000)

@@ -1,0 +1,6 @@
+pair,model,feat,auc,n,n_long,n_short,wr,pf,ann,mdd,sharpe,final_eq
+GBPUSD,XGB-cal,features_v3,0.5229,66,23,43,0.6515,2.254,0.53,-0.4,2.23,101817.14
+EURJPY,XGB-cal,features_v3,0.5542,119,119,0,0.5546,1.594,0.79,-0.96,1.251,102704.58
+EURUSD,Stack-cal,features_v3,0.5236,27,24,3,0.6667,2.026,0.25,-0.16,2.024,100840.23
+USDJPY,Stack-cal,features_v3,0.6259,158,158,0,0.6076,1.587,1.11,-0.99,1.232,103832.65
+USDCAD,Stack-cal,features,0.559,113,58,55,0.6195,1.867,0.59,-0.53,1.773,101997.22
